@@ -1,5 +1,7 @@
 # The discrepancy of Sylvester-Hadamard matrices in odd dimension
 
+Zenodo: [doi:10.5281/zenodo.24064367](https://doi.org/10.5281/zenodo.24064367) (all versions).
+
 Yitzchak Shmalo
 
 For the 2^k x 2^k Sylvester-Hadamard matrix H_k, disc(H_k) = 2^k - 2 rho(1,k), where rho(1,k) is the covering radius
